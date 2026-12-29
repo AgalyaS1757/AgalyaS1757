@@ -56,7 +56,7 @@ I enjoy transforming raw data into meaningful insights and building practical AI
 
 ### 📈 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AgalyaS1757&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=AgalyaS1757&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AgalyaS1757&layout=compact&theme=tokyonight)
 
