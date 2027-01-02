@@ -20,7 +20,7 @@ I enjoy transforming raw data into meaningful insights and building practical AI
 
 **Data Analytics:** Excel, Power BI, Tableau, Pandas, NumPy, Matplotlib
 
-**AI & Machine Learning:** Machine Learning fundamentals, NLP, TF-IDF, Recommendation Systems, Prompt Engineering
+**AI & Machine Learning:** Machine Learning fundamentals, NLP, TF-IDF, Recommendation Systems, Prompt Engineering, LLM, SLM
 
 **Tools:** Git, GitHub, VS Code, Google Colab, MySQL, Firebase
 
